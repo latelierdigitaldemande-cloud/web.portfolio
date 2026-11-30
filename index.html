@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LAD | Studio de web design</title>
 <meta name="description" content="Landing pages, sites vitrines et refontes : des sites élégants et clairs, qui valorisent votre savoir-faire et facilitent la prise de contact.">
-<link rel="icon" href="images/favicon-dark.png" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="images/favicon-light.png" media="(prefers-color-scheme: light)">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,6 +51,7 @@ nav{position:relative;display:flex;align-items:center;justify-content:center;gap
 .pill{display:flex;align-items:center;justify-content:center;gap:16px;width:min-content;max-width:1200px;padding:12px 24px;background:#00000090;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:12px;--bc:#ffffff21}
 .pin{display:flex;align-items:center;gap:39px}
 .logo{flex:none;width:29px;height:29px;object-fit:cover}
+nav .logo{width:36px;height:36px}
 .menu{display:flex;align-items:center;gap:39px}
 .links{display:flex;align-items:center;gap:36px}
 .links a{font:500 16px/1.1 Satoshi,"Satoshi Placeholder",sans-serif;letter-spacing:-.02em;white-space:pre}
@@ -138,10 +137,10 @@ nav .burger[aria-expanded=true] i:nth-child(2){opacity:0}
 .bc:nth-child(3) .bl{width:242px;height:95px;top:135px;right:861px;filter:blur(24px)}
 
 /* Avis */
-.grid{display:grid;grid-template-columns:repeat(3,minmax(50px,1fr));grid-auto-rows:minmax(0,1fr);justify-content:center;gap:32px;width:100%}
-.tc{align-self:start;justify-self:start;display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;padding:24px;background:#0d0d0d;border-radius:24px;--bc:#ffffff1f}
-.tc .q{width:100%;color:#ffffff8f}
-.tc .who{display:flex;align-items:center;gap:12px;width:100%}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(50px,1fr));grid-auto-rows:auto;justify-content:center;gap:16px;width:100%}
+.tc{align-self:stretch;justify-self:start;display:flex;flex-direction:column;align-items:center;gap:24px;width:100%;padding:24px;background:#0d0d0d;border-radius:24px;--bc:#ffffff1f}
+.tc .q{width:100%;font-size:14px;line-height:1.5;color:#ffffff8f}
+.tc .who{margin-top:auto;display:flex;align-items:center;gap:12px;width:100%}
 .tc .av{flex:none;width:36px;height:36px;border-radius:117px;overflow:hidden}
 .tc .av img{width:100%;height:100%;object-fit:cover}
 .tc .tx{flex:1 0 0;width:1px}
@@ -324,7 +323,7 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
   <div class="hd">
    <div class="badge bd">Notre expertise</div>
    <h2 class="t-cl">L’élégance au service de la <em>clarté.</em></h2>
-   <p class="lead l-cl">Image soignée, message limpide, navigation fluide : tout pour séduire et informer.</p>
+   <p class="lead l-cl">Un design élégant et des mots justes pour mettre votre activité en valeur.</p>
   </div>
   <div class="car" role="region" aria-roledescription="carousel" aria-label="Testimomials">
    <ul aria-atomic="false" aria-live="polite">
