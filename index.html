@@ -198,6 +198,9 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
 .js .navc{animation:ni .6s cubic-bezier(.22,1,.36,1) both}
 @keyframes ni{from{opacity:.001;transform:translateY(-150px)}}
 .w{display:inline-block}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.on{opacity:1;transform:none}
+.rv.lead{transition-delay:.1s}
 @media (prefers-reduced-motion:reduce){.mv{animation:none}.js .ap{opacity:1}.js .navc{animation:none}html{scroll-behavior:auto}}
 
 /* Tablette + mobile : nav compacte, grille avis 2 colonnes */
@@ -523,6 +526,15 @@ qas.forEach(function(q){
 
 /* Apparitions : rate / boutons / glow après 1 s */
 document.querySelectorAll(".ap").forEach(function(el){requestAnimationFrame(function(){requestAnimationFrame(function(){el.classList.add("on")})})});
+
+/* Apparition simple des titres et sous-titres au défilement (hors hero) */
+(function(){
+  if(rm||!("IntersectionObserver" in window))return;
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}});
+  },{threshold:.2,rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".sec h2,.sec .hd .lead,.cta h2,.cta .lead").forEach(function(el){el.classList.add("rv");io.observe(el)});
+})();
 
 /* Texte du hero : mot par mot (flou 10px, y 10px) */
 document.querySelectorAll(".wr").forEach(function(el,i){
