@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Web Site</title>
-<meta name="description" content="Made with me">
+<title>LAD | Studio de web design</title>
+<meta name="description" content="Landing pages, sites vitrines et refontes : des sites élégants et clairs, qui valorisent votre savoir-faire et facilitent la prise de contact.">
 <link rel="icon" href="images/favicon-dark.png" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="images/favicon-light.png" media="(prefers-color-scheme: light)">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -67,12 +67,9 @@ nav .burger[aria-expanded=true] i:nth-child(2){opacity:0}
 /* Hero */
 .hero{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;padding:160px 64px 210px;overflow:clip}
 .hero-c{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:32px;width:100%;max-width:1200px}
-.rate{display:flex;align-items:center;gap:10px}
-.rate img{width:52px;height:auto;aspect-ratio:1.01299;border-radius:303px;object-fit:cover}
-.rate-t{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.stars{display:flex;align-items:center;gap:2px}
-.stars svg{width:14px;aspect-ratio:1;fill:#fff}
-.rate p{font:500 16px/1.1 Satoshi,"Satoshi Placeholder",sans-serif;letter-spacing:-.02em;color:#ffffff8f;white-space:pre}
+.rate{display:flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;background:#111;border-radius:999px;--bc:#ffffff1c}
+.rate img{flex:none;width:28px;height:28px;border-radius:999px;object-fit:cover}
+.rate p{font:500 14px/1.1 Satoshi,"Satoshi Placeholder",sans-serif;letter-spacing:-.02em;color:#ffffff8f;white-space:pre}
 .hg{display:flex;flex-direction:column;align-items:center;gap:24px;width:100%}
 .hg .lead{max-width:619px}
 .t-cl{max-width:547px}.l-cl{width:575px;max-width:584px}.rt{max-width:516px}.rl{max-width:663px}.svc-t{max-width:472px}.svc-l{max-width:662px}.tt{max-width:759px}
@@ -283,7 +280,7 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
      <a href="#clients">Expertise</a>
      <a href="#Results">Réalisations</a>
      <a href="#services">Services</a>
-     <a href="#faQ">Méthode</a>
+     <a href="#faQ">Questions</a>
     </div>
     <a class="btn" href="#contact">Parlons de votre projet</a>
    </div>
@@ -295,19 +292,16 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
 
 <header class="hero" id="hero">
  <div class="hero-c">
-  <div class="rate ap" style="--dl:1s">
+  <div class="rate bd ap" style="--dl:1s">
    <img src="images/avatar-hero.webp" alt="" width="1254" height="1254">
-   <div class="rate-t">
-    <div class="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="st" d="M 9.749 15.477 L 14.879 18.632 C 15.151 18.797 15.496 18.782 15.753 18.594 C 16.01 18.406 16.128 18.082 16.053 17.772 L 14.658 11.886 L 19.223 7.948 C 19.461 7.739 19.552 7.409 19.455 7.108 C 19.357 6.806 19.09 6.592 18.774 6.563 L 12.783 6.075 L 10.475 0.488 C 10.354 0.193 10.068 0 9.749 0 C 9.431 0 9.144 0.193 9.023 0.488 L 6.715 6.075 L 0.724 6.563 C 0.406 6.59 0.136 6.806 0.038 7.109 C -0.06 7.412 0.034 7.745 0.275 7.953 L 4.84 11.89 L 3.445 17.772 C 3.37 18.082 3.488 18.406 3.745 18.594 C 4.002 18.782 4.347 18.797 4.619 18.632 Z" transform="translate(2.251 2.25)"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#st"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#st"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#st"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#st"/></svg></div>
-    <p>Créateur framer</p>
-   </div>
+   <p>Studio de web design</p>
   </div>
   <div class="hg">
-   <h1 class="wr">Gagnez une présence en ligne à la mesure de votre <em>expertise.</em></h1>
-   <p class="lead wr">Nous concevons des expériences web qui valorisent votre entreprise, donnent de la clarté à votre offre et facilitent la prise de contact.</p>
+   <h1 class="wr">Un site web à la hauteur de votre <em>savoir-faire.</em></h1>
+   <p class="lead wr">Présentez clairement votre activité et donnez à vos clients l’envie de vous contacter.</p>
    <div class="btns ap" style="--dl:1s">
-    <a class="btn" href="#contact">Discutons de votre projet</a>
-    <a class="btn ghost" href="#Results">Nos réalisations</a>
+    <a class="btn" href="#contact">Démarrer votre projet</a>
+    <a class="btn ghost" href="#Results">Voir nos réalisations</a>
    </div>
   </div>
  </div>
@@ -316,7 +310,7 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
 
 <section class="trust" aria-label="Ils nous font confiance">
  <div class="trust-in">
-  <p>Ils nous font confiance:</p>
+  <p>Ils nous font confiance</p>
   <div class="tick"><ul class="mv" data-v="--v-logo">
    <li><img src="images/client-logo-1.webp" alt="" width="2062" height="763"></li>
    <li><img src="images/client-logo-2.webp" alt="" width="1986" height="792"></li>
@@ -329,15 +323,15 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
  <div class="in">
   <div class="hd">
    <div class="badge bd">Notre expertise</div>
-   <h2 class="t-cl">Le design au service de vos <em>objectifs</em>.</h2>
-   <p class="lead l-cl">Une identité cohérente, une navigation intuitive et des contenus structurés : chaque détail contribue à la qualité de votre présence en ligne.</p>
+   <h2 class="t-cl">L’élégance au service de la <em>clarté.</em></h2>
+   <p class="lead l-cl">Image soignée, message limpide, navigation fluide : tout pour séduire et informer.</p>
   </div>
   <div class="car" role="region" aria-roledescription="carousel" aria-label="Testimomials">
    <ul aria-atomic="false" aria-live="polite">
-    <li aria-label="1 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-strategie.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Stratégie &amp; Conversion</h3><p>Nous structurons vos pages pour valoriser vos offres et encourager vos visiteurs à vous contacter.</p></div><div class="c"><p>Stratégie digitale</p><p>Visibilité &amp; acquisition clients</p></div></div></li>
-    <li aria-label="2 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-seo.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Performance &amp; SEO</h3><p>Nous améliorons la rapidité et la visibilité de votre site grâce aux bonnes pratiques SEO.</p></div><div class="c"><p>Optimisation web</p><p>Rapidité &amp; référencement</p></div></div></li>
-    <li aria-label="3 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-ux.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Expérience Utilisateur</h3><p>Nous concevons une navigation intuitive pour offrir une expérience fluide sur tous les écrans.</p></div><div class="c"><p>Design UX/UI</p><p>Navigation &amp; ergonomie</p></div></div></li>
-    <li aria-label="4 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-design.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Design &amp; Identité visuelle</h3><p>Nous adaptons le design de votre site à votre identité pour renforcer votre image de marque.</p></div><div class="c"><p>Design graphique</p><p>Identité &amp; esthétique</p></div></div></li>
+    <li aria-label="1 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-strategie.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Stratégie &amp; Conversion</h3><p>Un parcours clair qui guide vos visiteurs jusqu’au contact.</p></div><div class="c"><p>Stratégie digitale</p><p>Parcours &amp; contact</p></div></div></li>
+    <li aria-label="2 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-seo.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Performance &amp; SEO</h3><p>Un site rapide, avec de solides bases pour être trouvé.</p></div><div class="c"><p>Optimisation web</p><p>Rapidité &amp; référencement</p></div></div></li>
+    <li aria-label="3 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-ux.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Expérience Utilisateur</h3><p>Une navigation naturelle et fluide sur tous les écrans.</p></div><div class="c"><p>Design UX/UI</p><p>Confort &amp; simplicité</p></div></div></li>
+    <li aria-label="4 of 4"><div class="card bd"><div class="ph"><img src="images/expertise-design.webp" alt="" width="1536" height="1024"></div><div class="i"><h3>Identité visuelle</h3><p>Un univers cohérent, fidèle à votre personnalité.</p></div><div class="c"><p>Direction artistique</p><p>Image de marque</p></div></div></li>
    </ul>
    <div class="ctl" role="group" aria-label="Carousel pagination controls">
     <button type="button" class="prev" aria-label="Previous" hidden-state><img src="images/fleche-precedent.svg" alt="" width="40" height="40"></button>
@@ -351,8 +345,8 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
  <div class="in">
   <div class="hd">
    <div class="badge bd">Réalisations</div>
-   <h2 class="rt">Votre activité <em>inspire</em> nos créations.</h2>
-   <p class="lead rl">Découvrez une sélection de projets conçus pour présenter une expertise, valoriser une offre ou renouveler une présence en ligne.</p>
+   <h2 class="rt">Chaque projet a sa propre <em>signature.</em></h2>
+   <p class="lead rl">Des sites sur mesure pour valoriser un métier, une offre, une image.</p>
   </div>
   <div class="mq"><ul class="mv" data-v="--v-work">
    <li class="bd"><div class="ph"><img src="images/realisation-1.webp" alt="" width="1920" height="1460"></div><div class="ov"></div></li>
@@ -366,13 +360,13 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
  <div class="in">
   <div class="hd">
    <div class="badge bd">Services</div>
-   <h2 class="svc-t">Une offre adaptée à votre <em>projet.</em></h2>
-   <p class="lead svc-l">Présenter votre entreprise, promouvoir une offre ou moderniser l’existant : trois prestations pour répondre à vos besoins.</p>
+   <h2 class="svc-t">Une formule adaptée à votre <em>projet.</em></h2>
+   <p class="lead svc-l">Présenter, lancer ou repenser : choisissez la prestation adaptée.</p>
   </div>
   <div class="bento">
-   <div class="bc bd"><div class="bc-in"><h3>Landing pages</h3><p>Une page dédiée à votre offre, avec des arguments ciblés et un parcours conçu pour générer des demandes de contact.</p></div></div>
-   <div class="bc bd"><div class="bc-in"><h3>Sites vitrines</h3><p>Un ensemble de 1 à 5 pages pour présenter votre entreprise, détailler vos services et valoriser vos réalisations.</p></div><div class="bl"></div></div>
-   <div class="bc bd"><div class="bc-in"><h3>Refonte de sites web</h3><p>Un design modernisé, une navigation repensée et une expérience utilisateur améliorée pour mieux répondre aux attentes de vos visiteurs.</p></div><div class="bl"></div></div>
+   <div class="bc bd"><div class="bc-in"><h3>Landing pages</h3><p>Une page dédiée à votre offre, pensée pour générer des demandes.</p></div></div>
+   <div class="bc bd"><div class="bc-in"><h3>Sites vitrines</h3><p>De 1 à 5 pages pour présenter vos services et réalisations.</p></div><div class="bl"></div></div>
+   <div class="bc bd"><div class="bc-in"><h3>Refonte de sites web</h3><p>Votre site a vieilli&nbsp;? Nous modernisons son design et sa navigation.</p></div><div class="bl"></div></div>
   </div>
  </div>
 </section>
@@ -384,24 +378,24 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
    <h2 class="tt">Ils nous ont confié leur projet.<br>Voici leur <em>expérience.</em></h2>
   </div>
   <div class="grid">
-   <div class="tc bd"><p class="q">"Adorn took our brand to new heights with their innovative designs and strategic approach. Their team's creativity and attention to detail truly set them apart."</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Lisa Love</p><p class="ro">Co-founder of Monday</p></div></div></div>
-   <div class="tc bd"><p class="q">"Adorn took our brand to new heights with their innovative designs and strategic approach. Their team's creativity and attention to detail truly set them apart."</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Lisa Love</p><p class="ro">Co-founder of Monday</p></div></div></div>
-   <div class="tc bd"><p class="q">"Adorn took our brand to new heights with their innovative designs and strategic approach. Their team's creativity and attention to detail truly set them apart."</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Lisa Love</p><p class="ro">Co-founder of Monday</p></div></div></div>
-   <div class="tc bd"><p class="q">"Adorn took our brand to new heights with their innovative designs and strategic approach. Their team's creativity and attention to detail truly set them apart."</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Lisa Love</p><p class="ro">Co-founder of Monday</p></div></div></div>
-   <div class="tc bd x"><p class="q">"Adorn took our brand to new heights with their innovative designs and strategic approach. Their team's creativity and attention to detail truly set them apart."</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Lisa Love</p><p class="ro">Co-founder of Monday</p></div></div></div>
-   <div class="tc bd x"><p class="q">"Adorn took our brand to new heights with their innovative designs and strategic approach. Their team's creativity and attention to detail truly set them apart."</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Lisa Love</p><p class="ro">Co-founder of Monday</p></div></div></div>
+   <div class="tc bd"><p class="q">«&nbsp;Travailler avec L’Atelier Digital a été une super expérience. Ils ont créé un site moderne qui nous permet de présenter nos services et de recevoir de nouvelles demandes facilement.&nbsp;»</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Thomas Leroy</p><p class="ro">Chauffeur privé indépendant</p></div></div></div>
+   <div class="tc bd"><p class="q">«&nbsp;Une équipe à l’écoute et très professionnelle. Notre nouveau site reflète parfaitement notre univers et met vraiment en valeur nos projets.&nbsp;»</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Julie Morel</p><p class="ro">Décoratrice d’intérieur</p></div></div></div>
+   <div class="tc bd"><p class="q">«&nbsp;L’AD a parfaitement compris notre projet. Le site est moderne, clair et donne une vraie image professionnelle à notre startup.&nbsp;»</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Maxime Bernard</p><p class="ro">Co-fondateur de startup</p></div></div></div>
+   <div class="tc bd"><p class="q">«&nbsp;Très contents du résultat&nbsp;! Un site élégant, simple à utiliser et surtout adapté à notre activité. Merci pour votre travail.&nbsp;»</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Camille Petit</p><p class="ro">Fondatrice d’une agence immobilière</p></div></div></div>
+   <div class="tc bd x"><p class="q">«&nbsp;L’Atelier Digital nous a accompagnés dans la création de notre site vitrine. Le résultat est propre, professionnel et correspond exactement à nos attentes.&nbsp;»</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Antoine Martin</p><p class="ro">Artisan électricien</p></div></div></div>
+   <div class="tc bd x"><p class="q">«&nbsp;Une très bonne collaboration du début à la fin. Notre site présente enfin notre activité comme nous le souhaitions. Je recommande&nbsp;!&nbsp;»</p><div class="who"><div class="av"><img src="images/avatar-temoignage.webp" alt="" width="250" height="250"></div><div class="tx"><p class="nm">Sarah Laurent</p><p class="ro">Fondatrice d’une marque de décoration</p></div></div></div>
   </div>
  </div>
 </section>
 
 <section class="faq" id="faQ">
  <div class="faq-w">
-  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Quelle prestation choisir pour mon projet ?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Réponse à compléter.</p></div></div></div>
-  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Comment se déroule une refonte ?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Réponse à compléter.</p></div></div></div>
-  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Dois-je fournir les textes et les visuels ?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Réponse à compléter.</p></div></div></div>
-  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Quel budget et quel délai prévoir ?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Réponse à compléter.</p></div></div></div>
-  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">La prestation comprend-elle le référencement naturel ?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Réponse à compléter.</p></div></div></div>
-  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Pourrai-je modifier mes contenus après la livraison ?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Réponse à compléter.</p></div></div></div>
+  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Quelle prestation choisir pour mon projet&nbsp;?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>La landing page met en avant une offre précise, le site vitrine présente une entreprise et la refonte modernise un site existant.</p></div></div></div>
+  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Comment se déroule une refonte&nbsp;?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>L’analyse du site actuel précède la conception de la nouvelle version, mise en ligne après validation.</p><!-- À confirmer --></div></div></div>
+  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Dois-je fournir les textes et les visuels&nbsp;?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Les contenus existants constituent une bonne base, à compléter si nécessaire après un premier échange.</p><!-- Préciser ce qui est inclus --></div></div></div>
+  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Quel budget et quel délai prévoir&nbsp;?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Le tarif est établi sur devis selon l’ampleur du projet, avec un délai de 4 jours à 2 semaines.</p></div></div></div>
+  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Le référencement naturel est-il compris&nbsp;?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Oui, chaque prestation inclut un SEO de base, avec structure, titres et rapidité soignés pour être visible sur Google.</p></div></div></div>
+  <div class="qa bd"><button type="button" aria-expanded="false"><span class="qt">Pourrai-je modifier mes contenus après la livraison&nbsp;?</span><span class="ic"><i></i><i></i></span></button><div class="ans"><div><p>Oui, la mise à jour des textes et des images est expliquée à la livraison.</p><!-- À confirmer --></div></div></div>
  </div>
 </section>
 
@@ -409,10 +403,10 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
  <div class="cta-c">
   <div class="box bd">
    <div class="box-t">
-    <h2>Parlons de votre prochain <em>projet web</em>.</h2>
-    <p class="lead">Présentez-nous votre activité et vos ambitions. Nous vous proposerons une approche adaptée à vos besoins, à votre budget et à vos délais.</p>
+    <h2>Donnons forme à votre <em>projet.</em></h2>
+    <p class="lead">Parlez-nous de vos envies, de votre budget et de vos délais.</p>
    </div>
-   <a class="btn" href="#contact">Prendre rendez-vous</a>
+   <a class="btn" href="tel:0605998211">Prendre rendez-vous</a>
   </div>
  </div>
  <div class="cglow"><i class="g1"><b></b></i><i class="g2"><b></b></i><i class="g3"><b></b></i></div>
@@ -422,17 +416,17 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
  <div class="fin">
   <img class="logo" src="images/logo.webp" alt="" width="29" height="29">
   <div class="fm">
-   <div class="fnews"><h4>Votre projet commence ici.</h4><p>Une création ou une refonte en tête ?  Laissez-nous votre adresse e-mail pour échanger sur vos besoins.</p></div>
+   <div class="fnews"><h4>Votre projet commence ici.</h4><p>Un projet en tête&nbsp;? Échangeons.</p></div>
    <div class="sm">
-    <div><h5>Le studio</h5><a href="#clients">Expertise</a><a href="#Results">Réalisations</a><a href="#services">Services</a><a class="hm" href="#faQ">FAQ</a></div>
-    <div><h5>Informations</h5><a href="#contact">Contact</a><a href="#contact">Nos réseaux</a><a href="#contact">Réserver un site web</a></div>
+    <div><h5>Le studio</h5><a href="#clients">Expertise</a><a href="#Results">Réalisations</a><a href="#services">Services</a><a class="hm" href="#faQ">Questions</a></div>
+    <div><h5>Contact</h5><a href="tel:0605998211">06 05 99 82 11</a><a href="tel:0605998211">Réserver un appel</a></div>
    </div>
   </div>
  </div>
 </footer>
 <div class="copy">
  <div class="copy-in">
-  <div class="copy-l">© 2026 - Tous droits réservés.</div>
+  <div class="copy-l">© 2026 LAD. Tous droits réservés.</div>
   <div class="copy-r"><span>Design by</span><img src="images/logo-lad.webp" alt=""><span>LAD</span></div>
  </div>
 </div>
