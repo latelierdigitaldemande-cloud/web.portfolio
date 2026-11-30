@@ -6,12 +6,12 @@
 <title>LAD | Studio de web design</title>
 <meta name="description" content="Landing pages, sites vitrines et refontes : des sites élégants et clairs, qui valorisent votre savoir-faire et facilitent la prise de contact.">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://api.fontshare.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Instrument+Serif:ital@1&display=swap">
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap">
 <style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:block;src:url("fonts/Inter-Regular.woff2") format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:block;src:url("fonts/InstrumentSerif-Italic.woff2") format("woff2")}
+@font-face{font-family:"Satoshi";font-style:normal;font-weight:400;font-display:block;src:url("fonts/Satoshi-Regular.woff2") format("woff2")}
+@font-face{font-family:"Satoshi";font-style:normal;font-weight:500;font-display:block;src:url("fonts/Satoshi-Medium.woff2") format("woff2")}
+@font-face{font-family:"Satoshi";font-style:normal;font-weight:700;font-display:block;src:url("fonts/Satoshi-Bold.woff2") format("woff2")}
 @font-face{font-family:"Inter Placeholder";src:local("Arial");ascent-override:89.79%;descent-override:22.36%;line-gap-override:0%;size-adjust:107.89%}
 @font-face{font-family:"Satoshi Placeholder";src:local("Arial");ascent-override:102.23%;descent-override:24.29%;line-gap-override:10.12%;size-adjust:98.8%}
 :root{--conic:conic-gradient(red 0deg,#ff001a 54.8916deg,#00a6ff 106.699deg,#4797ff 162deg,#04f 252deg,#ff8000 306deg,red 360deg);--conic2:conic-gradient(#ffd9ad 0deg,#139ce5 180deg,#fd864d 360deg);--mut:#ffffff8f;--v-logo:50;--v-work:50}
@@ -48,7 +48,7 @@ h1 em{letter-spacing:-.01em}
 /* Nav */
 .navc{position:fixed;z-index:3;top:0;left:0;right:0}
 nav{position:relative;display:flex;align-items:center;justify-content:center;gap:24px;width:100%;padding:24px 64px;overflow:hidden}
-.pill{display:flex;align-items:center;justify-content:center;gap:16px;width:min-content;max-width:1200px;padding:12px 24px;background:#00000090;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:12px;--bc:#ffffff21}
+.pill{display:flex;align-items:center;justify-content:center;gap:16px;width:min-content;max-width:1200px;padding:12px 24px;background:#000000e6;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:12px;--bc:#ffffff21}
 .pin{display:flex;align-items:center;gap:39px}
 .logo{flex:none;width:29px;height:29px;object-fit:cover}
 nav .logo{width:36px;height:36px}
@@ -98,7 +98,7 @@ nav .burger[aria-expanded=true] i:nth-child(2){opacity:0}
 #clients .in{overflow:clip}
 /* Carrousel */
 .car{position:relative;width:100%}
-.car ul{display:flex;align-items:center;gap:24px;width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#0000 0%,#000 6%,#000 94%,#0000 100%);mask-image:linear-gradient(to right,#0000 0%,#000 6%,#000 94%,#0000 100%)}
+.car ul{display:flex;align-items:center;gap:24px;width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#0000 0%,#000 4%,#000 94%,#0000 100%);mask-image:linear-gradient(to right,#0000 0%,#000 4%,#000 94%,#0000 100%)}
 .car ul::-webkit-scrollbar{display:none}
 .car li{flex:none;scroll-snap-align:center;scroll-snap-stop:always}
 .card{display:flex;flex-direction:column;align-items:flex-start;gap:32px;width:340px;padding:32px;background:#0d0d0d;border-radius:24px;overflow:clip;--bc:#ffffff1f}
@@ -203,7 +203,7 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
 /* Tablette + mobile : nav compacte, grille avis 2 colonnes */
 @media (max-width:1199.98px){
  .navc{top:14px;left:12px;right:12px}
- nav{flex-direction:row;height:72px;padding:16px 24px;background:#00000090;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:12px;--bc:#ffffff21;overflow:hidden}
+ nav{flex-direction:row;height:72px;padding:16px 24px;background:#000000e6;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-radius:12px;--bc:#ffffff21;overflow:hidden}
  nav:after{content:"";position:absolute;inset:0;border:1px solid var(--bc);border-radius:inherit;pointer-events:none}
  nav.open{height:auto;flex-direction:column;justify-content:flex-start;padding:16px 24px 32px}
  .pill{flex:1 0 0;gap:10px;width:100%;padding:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-radius:0}
@@ -224,7 +224,7 @@ footer{position:relative;display:flex;flex-direction:column;align-items:center;g
 
 /* Mobile */
 @media (max-width:809.98px){
- h1{font-size:40px}h2{font-size:34px}.bc h3{font-size:32px}
+ h1{font-size:44px}h2{font-size:34px}.bc h3{font-size:32px}
  .hero{padding:160px 24px 170px}
  .hero-c{gap:24px}
  .btns{flex-direction:column}
