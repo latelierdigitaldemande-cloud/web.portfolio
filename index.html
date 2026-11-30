@@ -488,8 +488,8 @@ function loop(ul){
   ul.style.setProperty("--w",set+"px");ul.style.setProperty("--d",(set/speed)+"s");
 }
 function loops(){document.querySelectorAll(".mv").forEach(loop)}
-window.addEventListener("load",loops);
-var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(loops,200)});
+loops();
+var rt,lw=window.innerWidth;window.addEventListener("resize",function(){if(window.innerWidth===lw)return;lw=window.innerWidth;clearTimeout(rt);rt=setTimeout(loops,200)});
 
 /* Carrousel */
 document.querySelectorAll(".car").forEach(function(c){
